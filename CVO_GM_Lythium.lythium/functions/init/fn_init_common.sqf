@@ -14,5 +14,5 @@
 */
 
 
-missionNamespace setVariable ["cvo_nightKit", true];
-missionNamespace setVariable ["cvo_SOFKit", true];
+// missionNamespace setVariable ["cvo_nightKit", true];
+// missionNamespace setVariable ["cvo_SOFKit", true];
