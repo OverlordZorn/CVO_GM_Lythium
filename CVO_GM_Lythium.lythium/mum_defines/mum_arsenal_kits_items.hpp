@@ -61,6 +61,9 @@ class Immersion_Cigs: baseKit {
     addon_dependency = "cigs_core";
     class items {
 
+        // Immersive Cigs v4.0.0 renamed these; the arsenal skips whichever pair the loaded version doesn't have
+        class cigs_matches_standard {};
+        class cigs_lighter_zippo {};
         class cigs_matches {};
         class cigs_lighter {};
 

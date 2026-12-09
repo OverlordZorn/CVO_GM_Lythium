@@ -158,7 +158,7 @@ class mum_csc {
                 { "cigs_kosmos_cigpack", 1 },
                 { "cigs_apollo_cigpack", 1 },
                 { "cigs_voron_cigpack", 1 },
-                { "cigs_matches", 3 },
+                { "cigs_matches_standard", 3 }, // Immersive Cigs v4.0.0+ (cigs_matches before)
 
                 { "tsp_flashbang_cts9", 2 }, // flashbang
                 { "ACE_CableTie", 10 },
